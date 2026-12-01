@@ -50,6 +50,8 @@
   transition: transform .2s ease;
 }
 .project-card:hover .project-card-icon { transform: scale(1.03); }
+[data-card-layout="grid"] .project-card-art { display: flex; align-items: center; justify-content: center; }
+[data-card-layout="grid"] .project-card-icon { position: static; width: auto; height: auto; max-width: 80%; max-height: 80%; object-fit: contain; object-position: center; border-radius: 20px; }
 .project-card-body.card-body { padding: 16px; gap: 16px; text-align: left; }
 .project-card-heading { display: grid; gap: 5px; }
 .project-card-heading .card-title { font-size: 1.15rem; line-height: 1.35; font-weight: 750; }

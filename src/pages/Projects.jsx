@@ -5,6 +5,7 @@ import TagSelector from '../components/TagSelector';
 
 
 const allProjects = [
+
   {
     title: "ReviloDev.com",
     subtitle: "Personal developer website",
@@ -17,7 +18,19 @@ const allProjects = [
     linkname: "Visit",
     tag: "Websites",
   },
-    {
+  {
+    title: "Galaxy Messages",
+    subtitle: "Android messaging with a One UI-inspired experience",
+    img: "/assets/message-bg.png",
+    description: "",
+    rows: [
+      { content: <p><b>Published:</b> Dec 1, 2026</p> },
+    ],
+    PolicyUrl: "/galaxy-messages-privacy-policy",
+    PolicyName: "Privacy Policy",
+    tag: "Apps",
+  },
+  {
     title: "Flow - Habits and Streaks",
     subtitle: "Android OneUI habit tracker",
     img: "/assets/flow-icon.png",
@@ -216,6 +229,8 @@ const allProjects = [
     rows: [{ content: <p><b>Published:</b> Sep 30, 2026</p> }],
     linkUrl: "https://www.curseforge.com/minecraft/modpacks/mythcraft-6",
     linkname: "Visit",
+    PolicyUrl: "/projects/mc6/wiki",
+    PolicyName: "Wiki",
     tag: "Modding",
   },
   {

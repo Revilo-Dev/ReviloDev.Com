@@ -23,11 +23,19 @@ function Modding() {
             title="Mythcraft 6"
             links={[
               { label: 'About', to: '/Under-Development', icon: Info },
-              { label: 'Wiki', to: '/Under-Development', icon: BookOpen },
+              { label: 'Wiki', to: '/projects/mc6/wiki', icon: BookOpen },
               { label: 'Link', to: 'https://www.curseforge.com/minecraft/modpacks/mythcraft-6', icon: LinkIcon },
             ]}
           />
-
+          <ItemCard
+            image="/assets/avarice.png"
+            title="Gateways to Avarice"
+            links={[
+              { label: 'About', to: '/Under-Development', icon: Info },
+              { label: 'Wiki', to: '/Under-Development', icon: BookOpen },              
+              { label: 'Link', to: 'https://www.curseforge.com/minecraft/mc-mods/gateways-to-avarice', icon: LinkIcon },
+            ]}
+          />
 
           <ItemCard
             image="/assets/runic.png"
@@ -43,7 +51,7 @@ function Modding() {
             title="Boundless: Quests"
             links={[
               { label: 'About', to: '/Under-Development', icon: Info },
-              { label: 'Wiki', to: '/Under-Development', icon: BookOpen },              
+              { label: 'Wiki (WIP)', to: '/projects/boundless/wiki', icon: BookOpen },
               { label: 'Link', to: 'https://www.curseforge.com/minecraft/mc-mods/boundless-quests', icon: LinkIcon },
             ]}
           />
@@ -63,15 +71,6 @@ function Modding() {
               { label: 'About', to: '/Under-Development', icon: Info },
               { label: 'Wiki', to: '/projects/levelup/wiki', icon: BookOpen },
               { label: 'Link', to: 'https://www.curseforge.com/minecraft/mc-mods/levelup-leveling-api', icon: LinkIcon },
-            ]}
-          />
-          <ItemCard
-            image="/assets/avarice.png"
-            title="Gateways to Avarice"
-            links={[
-              { label: 'About', to: '/Under-Development', icon: Info },
-              { label: 'Wiki', to: '/Under-Development', icon: BookOpen },              
-              { label: 'Link', to: 'https://www.curseforge.com/minecraft/mc-mods/gateways-to-avarice', icon: LinkIcon },
             ]}
           />
             <ItemCard

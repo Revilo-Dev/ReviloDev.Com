@@ -20,8 +20,10 @@ import RunicWiki from './pages/modding/runic/runicwiki.jsx';
 import AuraWiki from './pages/modding/aura/aurawiki.jsx';
 import LevelUpWiki from './pages/modding/levelup/levelupwiki.jsx';
 import BoundlessWiki from './pages/modding/boundless/boundlesswiki.jsx';
+import MC6Wiki from './pages/modding/mc6/mc6wiki.jsx';
 import UnderDevelopment from './pages/UnderDevelopment.jsx';
 import FlowPrivacyPolicy from './pages/FlowPrivacyPolicy.jsx';
+import GalaxyMessagesPrivacyPolicy from './pages/GalaxyMessagesPrivacyPolicy.jsx';
 import OneWidgetPrivacyPolicy from './pages/OneWidgetPrivacyPolicy.jsx';
 import EnforcedWiki from './pages/modding/enforced/enforcedwiki.jsx';
 import ArsenalWiki from './pages/modding/arsenal/arsenalwiki.jsx';
@@ -89,6 +91,7 @@ function App() {
           <Route path="/About" element={<About />} />
           <Route path="/Projects" element={<Projects />} />
           <Route path="/flow-privacy-policy" element={<FlowPrivacyPolicy />} />
+          <Route path="/galaxy-messages-privacy-policy" element={<GalaxyMessagesPrivacyPolicy />} />
           <Route path="/onewidget-privacy-policy" element={<OneWidgetPrivacyPolicy />} />
           <Route path="/Modding" element={<Modding />} />
           <Route path="/Gallery" element={<Links />} />
@@ -108,6 +111,8 @@ function App() {
           <Route path="/projects/arsenal/wiki" element={<ArsenalWiki />} />
           <Route path="/projects/arsenal/wiki/:slug" element={<ArsenalWiki />} />
           <Route path="/Boundless-Wiki" element={<BoundlessWiki />} />
+          <Route path="/projects/boundless/wiki" element={<BoundlessWiki />} />
+          <Route path="/projects/mc6/wiki" element={<MC6Wiki />} />
           <Route path="/Gallery" element={<Links />} />
         </Routes>
 
